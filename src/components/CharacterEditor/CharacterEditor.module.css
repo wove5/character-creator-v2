@@ -8,6 +8,9 @@
 
 .header {
   padding-bottom: 64px;
+  /* the header width will never quite reach exactly 65% but
+   will sometimes get close before wrapping the text line content */
+  max-width: 65%;
 }
 
 .title {
@@ -24,7 +27,13 @@
 }
 
 .characterWrapper {
+  position: fixed;
+  top: 15%;
+  left: 60%;
+  bottom: 5%;
+  min-height: 500px;
 }
 
 .controlColumn {
+  max-width: 50%;
 }
