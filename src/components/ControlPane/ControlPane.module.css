@@ -12,6 +12,9 @@
   margin-bottom: 32px;
   overflow-x: auto;
   white-space: nowrap;
+  /* need to make ctrl pane render above the perspective effect
+     which is position: fixed, so making this positioned also */
+  position: relative;
 }
 
 .title {

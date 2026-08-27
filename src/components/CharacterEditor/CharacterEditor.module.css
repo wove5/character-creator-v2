@@ -19,11 +19,15 @@
   margin-top: 0;
   margin-bottom: 16px;
   letter-spacing: -0.5px;
+  /* this will make the perspective effect render behind title */
+  position: relative;
 }
 
 .description {
   font-size: 1.25rem;
   margin: 0;
+  position: relative;
+  /* this will make the perspective effect render behind description */
 }
 
 .characterWrapper {
@@ -36,4 +40,19 @@
 
 .controlColumn {
   max-width: 50%;
+}
+
+.perspectiveEffect {
+  position: fixed;
+  top: 60%;
+  bottom: 0;
+  /* an alternative way */
+  /* height: 40%; */
+  /* to see how the height is calculated, perform the
+     following calculation in the console:
+     const viewportHeight = window.innerHeight;
+     console.log(viewportHeight); 
+     "calc 0.4 times the result"  */
+  width: 100%;
+  background-color: hsl(195deg 20% 86%);
 }
