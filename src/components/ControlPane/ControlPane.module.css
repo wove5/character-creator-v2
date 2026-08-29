@@ -15,12 +15,35 @@
   /* need to make ctrl pane render above the perspective effect
      which is position: fixed, so making this positioned also */
   position: relative;
+  @media (max-width: 400px) {
+    display: inline-block;
+    margin: 0 5px;
+    text-align: center;
+    width: 90%;
+  }
+}
+
+@media (max-width: 400px) {
+  .controlPane:first-child {
+    margin-left: 0px;
+  }
 }
 
 .title {
   margin: 0;
+  
   /* Optical centering */
   margin-bottom: -4px;
+
+  @media (max-width: 400px) {
+    /* centering trick seems to work with sticky */
+    position: sticky;
+    top: 0px;
+    left: 0px;
+    right: 0px;
+    bottom: 0px;
+    margin: auto;
+  }  
 }
 
 .metadata {

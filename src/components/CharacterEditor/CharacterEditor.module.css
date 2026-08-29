@@ -36,10 +36,31 @@
   left: 60%;
   bottom: 5%;
   min-height: 500px;
+  @media (max-width: 400px) {
+    top: 5%;
+    left: 55%;
+    bottom: 30%;
+    min-height: 400px;
+  }
 }
 
 .controlColumn {
-  max-width: 50%;
+  @media (max-width: 400px) {
+    position: fixed;
+    top: 70%;
+
+    /* fit more of the control pane on mobile device */
+    left: 5%;
+    /* or make it neat and align crtl pane with header? */
+    left: 32px;
+
+    width: 90%;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+  @media (min-width: 401px) {
+    width: 50%;
+  }
 }
 
 .perspectiveEffect {
